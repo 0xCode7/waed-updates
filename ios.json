@@ -1,0 +1,39 @@
+{
+  "name": "واعد",
+  "apps": [
+    {
+      "name": "واعد",
+      "bundleIdentifier": "site.waed.app",
+      "developerName": "مركز واعد",
+      "subtitle": "القرآن والعبادة ومتابعة الحلقات",
+      "localizedDescription": "تطبيق مركز واعد: المصحف، والمواقيت، والأذكار، ومتابعة الحلقات.",
+      "iconURL": "https://waed.site/icons/icon-512.png",
+      "tintColor": "0c4d61",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "0.1.24",
+          "buildVersion": "124",
+          "date": "2027-01-01T21:48:53.974Z",
+          "downloadURL": "https://github.com/0xCode7/waed-updates/raw/main/waed-0.1.24.ipa",
+          "size": 74696175,
+          "localizedDescription": "النسخة 0.1.24"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "لفتح واعد بوجهك لو شغّلت قفل التطبيق",
+          "NSAlarmKitUsageDescription": "ليرن منبه الفجر في موعده والهاتف صامت",
+          "NSSpeechRecognitionUsageDescription": "لمتابعة تسميعك وإظهار الآيات وأنت تقرأ",
+          "NSLocationWhenInUseUsageDescription": "لحساب اتجاه القبلة ومواقيت الصلاة في مكانك",
+          "NSMotionUsageDescription": "لتوجيه بوصلة القبلة مع حركة الهاتف",
+          "NSCameraUsageDescription": "للظهور بالكاميرا في الحلقات الأونلاين",
+          "NSMicrophoneUsageDescription": "للتحدث في الحلقات الأونلاين وإرسال الرسائل الصوتية"
+        }
+      }
+    }
+  ]
+}
